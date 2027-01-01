@@ -1,0 +1,9 @@
+{
+  "name": "apkfacil-weight",
+  "applicationId": "com.apkfacil.weight",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdk": 24,
+  "targetSdk": 35,
+  "keystore": "apkfacil"
+}
